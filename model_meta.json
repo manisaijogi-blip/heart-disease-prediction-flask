@@ -1,0 +1,1 @@
+{"best": "Logistic Regression", "results": {"SVM": {"accuracy": 91.0, "cv": 90.5}, "Random Forest": {"accuracy": 90.5, "cv": 91.0}, "Logistic Regression": {"accuracy": 91.0, "cv": 91.2}, "Decision Tree": {"accuracy": 83.0, "cv": 81.6}, "KNN": {"accuracy": 91.0, "cv": 87.1}}}
