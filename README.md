@@ -4,6 +4,8 @@ Flask web app that compares SVM, Random Forest, Logistic Regression, Decision Tr
 
 **Data:** 1000 synthetic records modelled loosely on the UCI Heart Disease data. Accuracy figures do not show real-world performance. **Not for medical use.**
 
+![App screenshot](screenshot.png)
+
 ## Tech used
 Python, Flask, scikit-learn, pandas, SQLite, HTML, CSS, JavaScript
 
